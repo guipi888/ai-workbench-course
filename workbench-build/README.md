@@ -8,7 +8,7 @@ v1.6
 
 ## 3. 直接下载
 
-[下载 AI工作台搭建-技能包-v1.6.zip](https://github.com/guipi888/ai-workbench-course/releases/download/workbench-build-v1.6/AI工作台搭建-技能包-v1.6.zip)
+[下载 AI工作台搭建-技能包-v1.6.zip](https://github.com/guipi888/ai-workbench-course/releases/download/workbench-build-v1.6/ai-workbench-build-v1.6.zip)
 
 ## 4. 核心能力
 

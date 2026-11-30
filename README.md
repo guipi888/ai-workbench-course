@@ -6,8 +6,8 @@
 
 | 项目 | 当前版本 | 直接下载 |
 |---|---|---|
-| AI 工作台搭建 | v1.6 | [下载技能包](https://github.com/guipi888/ai-workbench-course/releases/download/workbench-build-v1.6/AI工作台搭建-技能包-v1.6.zip) |
-| AI 工作台迭代 | v1.2 | [下载技能包](https://github.com/guipi888/ai-workbench-course/releases/download/workbench-iterate-v1.2/AI工作台迭代-技能包-v1.2.zip) |
+| AI 工作台搭建 | v1.6 | [下载技能包](https://github.com/guipi888/ai-workbench-course/releases/download/workbench-build-v1.6/ai-workbench-build-v1.6.zip) |
+| AI 工作台迭代 | v1.2 | [下载技能包](https://github.com/guipi888/ai-workbench-course/releases/download/workbench-iterate-v1.2/ai-workbench-iterate-v1.2.zip) |
 
 ## 3. 使用方法
 
@@ -27,3 +27,4 @@
 |---|---|---|---|
 | v1.0 | 2026-11-30 | 创建课程技能包发布仓库，收录工作台搭建与工作台迭代两个项目 | 桂皮 |
 | v1.1 | 2026-11-30 | 修正工作台迭代外发版本为 v1.2，同步下载链接与 Release 标签 | 桂皮 |
+| v1.2 | 2026-11-30 | Release 附件改用 ASCII 文件名，避免 GitHub 过滤中文名导致下载链接 404 | 桂皮 |
