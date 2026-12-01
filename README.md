@@ -8,7 +8,9 @@
 |---|---|---|
 | AI 工作台搭建 | v1.6 | [下载技能包](https://github.com/guipi888/ai-workbench-course/releases/download/workbench-build-v1.6/ai-workbench-build-v1.6.zip) |
 | AI 工作台迭代 | v1.2 | [下载技能包](https://github.com/guipi888/ai-workbench-course/releases/download/workbench-iterate-v1.2/ai-workbench-iterate-v1.2.zip) |
-| 个人成长工作台 | v1.4 | [下载案例包](https://github.com/guipi888/ai-workbench-course/releases/download/personal-growth-workbench-v1.4/personal-growth-workbench-v1.4.zip) |
+| 个人成长工作台 | v1.6 | [下载案例包](https://github.com/guipi888/ai-workbench-course/releases/download/personal-growth-workbench-v1.6/personal-growth-workbench-v1.6.zip) |
+
+> 个人成长工作台旧 v1.4 下载地址保留作历史兼容入口，当前统一版本与新增文档附件均为 v1.6。
 
 ## 3. 使用方法
 
@@ -32,3 +34,4 @@
 | v1.2 | 2026-11-30 | Release 附件改用 ASCII 文件名，避免 GitHub 过滤中文名导致下载链接 404 | 桂皮 |
 | v1.3 | 2026-11-30 | 新增个人成长工作台 v1.4 案例包与独立 Release 下载链接 | 桂皮 |
 | v1.4 | 2026-12-01 | 覆盖更新个人成长工作台 v1.4 案例包，修复桌面布局裁切，下载地址保持不变 | 皮仔 |
+| v1.5 | 2026-12-01 | 个人成长工作台当前版本统一为 v1.6，新增 v1.6 Release 与仓库压缩包，v1.4 保留为历史兼容入口 | 皮仔 |
