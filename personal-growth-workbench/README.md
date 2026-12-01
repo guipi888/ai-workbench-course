@@ -4,13 +4,13 @@
 
 ## 2. 当前版本
 
-v1.6
+v1.4
 
-本次修复桌面端顶部插画、日期条、习惯卡与相册 SVG 被裁切的问题，并补充窄屏浮层防重叠与习惯编辑按钮定位。
+2026-12-01 已按覆盖逻辑更新：保留原 v1.4 下载地址，替换为修复桌面端顶部插画、日期条、习惯卡与相册 SVG 裁切后的最新可运行包。
 
 ## 3. 直接下载
 
-[下载个人成长工作台 v1.6](https://github.com/guipi888/ai-workbench-course/releases/download/personal-growth-workbench-v1.6/personal-growth-workbench-v1.6.zip)
+[下载个人成长工作台 v1.4](https://github.com/guipi888/ai-workbench-course/releases/download/personal-growth-workbench-v1.4/personal-growth-workbench-v1.4.zip)
 
 ## 4. 包内内容
 
@@ -30,4 +30,4 @@ v1.6
 | 版本 | 日期 | 更新内容摘要 | 操作人 |
 |---|---|---|---|
 | v1.4 | 2026-11-30 | 发布前审计：移除本机路径 fallback，修正文档数量与示例文案，对齐 LocalDB/1.6 标识 | 桂皮 |
-| v1.6 | 2026-12-01 | 修复桌面 Grid 行高压扁导致顶部插画、日期条、习惯卡与相册 SVG 裁切；补窄屏浮层与习惯编辑按钮定位 | 皮仔 |
+| v1.4 | 2026-12-01 | 覆盖更新：修复桌面 Grid 行高压扁导致顶部插画、日期条、习惯卡与相册 SVG 裁切；补窄屏浮层与习惯编辑按钮定位 | 皮仔 |
