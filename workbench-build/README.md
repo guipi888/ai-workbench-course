@@ -4,11 +4,11 @@
 
 ## 2. 当前版本
 
-v1.6
+v1.7
 
 ## 3. 直接下载
 
-[下载 AI工作台搭建-技能包-v1.6.zip](https://github.com/guipi888/ai-workbench-course/releases/download/workbench-build-v1.6/ai-workbench-build-v1.6.zip)
+[下载 AI工作台搭建-技能包-v1.7.zip](https://github.com/guipi888/ai-workbench-course/releases/download/workbench-build-v1.7/ai-workbench-build-v1.7.zip)
 
 ## 4. 核心能力
 
@@ -28,3 +28,4 @@ v1.6
 | 版本 | 日期 | 更新内容摘要 | 操作人 |
 |---|---|---|---|
 | v1.6 | 2026-11-30 | 三模式统一五步、两档深度；新增现状账本与踩坑记录；所有模式测试必跑 | 桂皮 |
+| v1.7 | 2026-12-02 | 五步统一逐步确认门控；每步结束必须停止，用户针对确认卡单独回复 1 才进入下一步；禁止自动连播与预生成下一阶段文件 | 桂皮 |
